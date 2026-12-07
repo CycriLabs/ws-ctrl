@@ -1,3 +1,11 @@
+# [1.7.0](https://github.com/CycriLabs/ws-ctrl/compare/1.6.0...1.7.0) (2026-12-07)
+
+
+### Features
+
+* add completion command for tab completion of the workspace cli.sh ([40568a9](https://github.com/CycriLabs/ws-ctrl/commit/40568a9ef518d3568ee78d70286ce191f33a4130))
+* support URL switch of bitbucket to ssh.bitbucket.org ([#14](https://github.com/CycriLabs/ws-ctrl/issues/14)) ([dda4c7d](https://github.com/CycriLabs/ws-ctrl/commit/dda4c7daf3783b75907ecc4c77d48e32709fb7d3))
+
 # [1.6.0](https://github.com/CycriLabs/ws-ctrl/compare/1.5.0...1.6.0) (2025-08-15)
 
 
