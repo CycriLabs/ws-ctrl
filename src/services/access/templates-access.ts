@@ -77,7 +77,7 @@ export class TemplatesAccess {
     // - add support for HTTPS URLs when provided in config
     // - add support for different repository hosts
     // - add support for different tenants
-    return `git@bitbucket.org:${this.config.organization}/${name}.git`;
+    return `git@ssh.bitbucket.org:${this.config.organization}/${name}.git`;
   }
 
   async initWorkspace(): Promise<void> {

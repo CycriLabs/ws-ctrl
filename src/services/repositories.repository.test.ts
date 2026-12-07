@@ -67,7 +67,7 @@ describe('RepositoriesRepository', () => {
         id: 'minimal',
         name: 'minimal',
         alias: 'minimal',
-        url: 'git@bitbucket.org:acme/minimal.git',
+        url: 'git@ssh.bitbucket.org:acme/minimal.git',
         attributes: {
           type: 'UNKNOWN',
         },
